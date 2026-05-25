@@ -1,0 +1,13 @@
+[package]
+name = "agent-state-machine"
+version = "0.1.0"
+edition = "2021"
+description = "Generic labeled state machine for AI agent control flows"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/agent-state-machine-rs"
+keywords = ["llm", "agent", "fsm", "state", "control"]
+categories = ["data-structures"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
+serde_json = "1"
