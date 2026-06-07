@@ -1,0 +1,9 @@
+# Compiled output / build artifacts
+/target
+
+# Cargo.lock is not committed for libraries
+Cargo.lock
+
+# Backup and editor files
+**/*.rs.bk
+*.log
